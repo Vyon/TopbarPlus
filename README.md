@@ -1,1 +1,2 @@
-https://1foreverhd.github.io/TopbarPlus/
+Repository: https://1foreverhd.github.io/TopbarPlus/
+Thread: https://devforum.roblox.com/t/topbarplus-v331-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more

@@ -10,16 +10,19 @@ jobs:
     name: Create release
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v2
-        
-      - name: Setup foreman
-        uses: rojo-rbx/setup-foreman@v2
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Checkout Code
+        uses: actions/checkout@v3
 
-      - name: Build asset
-        run: rojo build src/default.project.json --output Icon.rbxm
+      - uses: kalrnlo/setup-rokit@v1.0.0
+        name: Setup RoKit
+        with:
+            token: ${{ github.token }}
+
+      - name: "Build"
+        run: |
+            rokit install --no-trust-check
+            wally install
+            rojo build src/default.project.json -o Icon.rbxm
 
       - name: Git Release
         uses: anton-yurchenko/git-release@v3.4.3

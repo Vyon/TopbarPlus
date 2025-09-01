@@ -1,0 +1,11 @@
+[package]
+name = "vyon/topbarplus"
+version = "3.0.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+license = "MIT"
+exclude = ["**"]
+include = ["src", "src/*", "default.project.json", "wally.toml"]
+description = "Fork of TopbarPlus starting from commit be5390f"
+
+[dependencies]
