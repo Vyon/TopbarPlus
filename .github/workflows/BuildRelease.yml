@@ -22,7 +22,7 @@ jobs:
         run: |
             rokit install --no-trust-check
             wally install
-            rojo build src/default.project.json -o Icon.rbxm
+            rojo build default.project.json -o Icon.rbxm
 
       - name: Git Release
         uses: anton-yurchenko/git-release@v3.4.3
